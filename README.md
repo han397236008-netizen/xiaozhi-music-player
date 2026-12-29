@@ -20,14 +20,14 @@
 2. （可选）`pip install soundfile` —— 装了才能导出 MP3 / WAV，不装只能下 OGG
 3. 复制 `device_mac.example.txt` 为 `device_mac.txt`，把里面那行改成你那台设备的 MAC：
    ```
-   1c:db:d4:aa:b0:b4
+   aa:bb:cc:dd:ee:ff
    ```
 4. 双击 `启动点歌台.bat`，浏览器会自动打开 `http://127.0.0.1:8899/`
 
 命令行方式：
 
 ```bash
-set XZ_DEVICE_MAC=1c:db:d4:aa:b0:b4
+set XZ_DEVICE_MAC=aa:bb:cc:dd:ee:ff
 python app.py
 ```
 
