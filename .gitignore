@@ -1,0 +1,12 @@
+# 设备身份（自己的 MAC，不要提交）
+device_mac.txt
+.env
+
+# 运行时产物
+__pycache__/
+*.pyc
+_test.log
+_test.err
+*.ogg
+*.mp3
+*.wav
